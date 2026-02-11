@@ -1,17 +1,13 @@
 import React from 'react'
-import { useState ,useEffect } from 'react'
 import BlogList from './BlogList';
-import useFetch from './useFetch';
+import { useSelector } from 'react-redux';
 
 const Home = () => {
-  const{Data, Load, Error} = useFetch('http://localhost:8000/blogs');
+  const blogs = useSelector((state) => state.blog.blogs);
 
   return (
     <div className='Home'>
-      {Error && <div>There is a console.error --- Error </div>}
-      {Load && <div>Loading.......</div>}
-      { Data && <BlogList blogs={Data} title="All Blogs"/> }
-      {/* <BlogList blogs={blogs.filter((blog)=> blog.author  === "Pankaj")} title="Pankaj's Blog"/> */}
+      {blogs && <BlogList blogs={blogs} title="All Blogs" />}
     </div>
   );
 }
