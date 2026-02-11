@@ -16,7 +16,7 @@ export const blogSlice = createSlice({
       state.blogs.push(action.payload);
     },
     deleteBlog: (state, action) => {
-      state.blogs = state.blogs.filter(blog => blog.id != action.payload);
+      state.blogs = state.blogs.filter(blog => String(blog.id) !== String(action.payload));
     }
   }
 });

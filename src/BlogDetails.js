@@ -5,7 +5,7 @@ import { deleteBlog } from "./feature/blog.slice";
 const BlogDetails = () => {
     const { id } = useParams();
     const blogs = useSelector((state) => state.blog.blogs);
-    const blog = blogs.find(blog => blog.id == id);
+    const blog = blogs.find(blog => String(blog.id) === id);
     const navigate = useNavigate();
     const dispatch = useDispatch();
 
