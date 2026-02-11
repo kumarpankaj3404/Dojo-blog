@@ -12,9 +12,9 @@ function App() {
         <Navbar />
         <div className="content max-w-4xl mx-auto p-6 md:p-10">
           <Routes>
-            <Route path="/Dojo-blog/" element={<Home />} />
-            <Route path="/Dojo-blog/create" element={<Create />} />
-            <Route path="/Dojo-blog/blogs/:id" element={<BlogDetails />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/create" element={<Create />} />
+            <Route path="/blogs/:id" element={<BlogDetails />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </div>

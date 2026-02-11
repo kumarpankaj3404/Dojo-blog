@@ -11,7 +11,7 @@ const BlogDetails = () => {
 
     const handleDelete = () => {
         dispatch(deleteBlog(id));
-        navigate('/Dojo-blog/');
+        navigate('/');
     }
 
     return (

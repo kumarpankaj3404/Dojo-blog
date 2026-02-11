@@ -16,7 +16,7 @@ const Create = () => {
     const blog = { title, body, author, id: Date.now() };
     
     dispatch(addBlog(blog));
-    navigate('/Dojo-blog/');
+    navigate('/');
   }
 
 
